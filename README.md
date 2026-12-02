@@ -11,10 +11,6 @@
 
 - 👨‍💻 Previously worked at [Long Sage Group](https://www.long-sage.com/), [brokertarieven](https://brokertarieven.nl), [brokerdata](https://brokerdata.tech), [compareallbrokers](https://compareallbrokers.com)
 
-- 🌱 I’m currently learning **"Every challenges is the new lesson to learn"**
-
-- 🤝 I’m looking for help with **JavaScript**
-
 - 👨‍💻 All of my projects are available at this [link](https://github.com/ashiqulshourav/websites)
 
 - 💬 Ask me about **MERN & MEVN**
