@@ -21,7 +21,7 @@
 
 - 📫 How to reach me **ashiqulshouravdev@gmail.com**
 
-- 📄 Know about my experiences in this [Resume](https://drive.google.com/file/d/1kXIFdOjuAoPcTyF7wJFKUg3Wr51PmXti/view?usp=sharing)
+- 📄 Know about my experiences in this [Resume](https://drive.google.com/file/d/1uexBtUY8394OHZgSYMb5eww5kFBxGZ4A/view?usp=sharing)
 <br/>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
